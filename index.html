@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102b35">
+  <meta name="description" content="Track claims, evidence and stakeholder positions on Australian wealth inequality and tax reform.">
+  <title>Australia Wealth &amp; Tax Policy Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Australia Wealth and Tax Policy Tracker home"><span class="brand-mark">W</span><span>POLICY OBSERVER <i>/ AUSTRALIA</i></span></a>
+      <div class="top-meta"><span class="live-dot"></span> TRACKER SNAPSHOT <b>10 DEC 2026</b></div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">WEALTH, TAX &amp; THE AUSTRALIAN ECONOMY</p>
+          <h1>Who holds wealth.<br><em>Who pays tax.</em></h1>
+          <p class="dek">A source-led record of how Australia is responding to wealth inequality, wealth-tax proposals and the distribution of tax burdens.</p>
+          <div class="hero-tags"><span>FEDERAL JURISDICTION</span><span>CLAIMS + EVIDENCE</span><span>UPDATED AS SOURCES CHANGE</span></div>
+        </div>
+        <aside class="hero-status" aria-label="Current policy snapshot">
+          <div class="status-head"><span class="status-pill"><span></span> POLICY WATCH</span><span class="mono">10.12.26</span></div>
+          <h2>Australia has no annual net wealth tax.</h2>
+          <p>But substantial changes to capital gains tax, negative gearing and discretionary trusts are legislated to take effect from 2027–28.</p>
+          <a href="#assessment">Read the current assessment <span aria-hidden="true">↘</span></a>
+        </aside>
+      </section>
+
+      <section class="metrics" aria-label="Tracker overview">
+        <div><span class="metric-num" id="metricEntries">—</span><span class="metric-label">TRACKED ITEMS</span></div>
+        <div><span class="metric-num">10</span><span class="metric-label">STAKEHOLDER GROUPS</span></div>
+        <div><span class="metric-num">3</span><span class="metric-label">EVIDENCE LENSES</span></div>
+        <div><span class="metric-num">2025—26</span><span class="metric-label">COVERAGE WINDOW</span></div>
+        <div class="method-note"><span class="metric-label">READING GUIDE</span><p>Evidence, commentary and speculation are marked separately. A claim is not treated as proven just because a stakeholder states it.</p></div>
+      </section>
+
+      <section class="assessment" id="assessment">
+        <div class="section-kicker"><span>01 / EDITORIAL SNAPSHOT</span><span>LAST REVIEWED 10 DEC 2026</span></div>
+        <div class="assessment-grid">
+          <div class="assessment-title"><p class="eyebrow">CURRENT ASSESSMENT</p><h2>A shift in tax settings.<br><em>No wealth tax.</em></h2><span class="confidence"><span></span> CONFIDENCE: MODERATE</span></div>
+          <div class="assessment-body" id="assessmentBody"></div>
+        </div>
+        <div class="watch-row"><b>WATCH NEXT</b><span>Implementation rules and carve-outs</span><span>New-build and rental supply data</span><span>Small-business sale outcomes</span><span>Any inheritance-tax policy change</span></div>
+        <button class="text-button" id="editAssessmentBtn" type="button">Edit this assessment</button>
+      </section>
+
+      <section class="tracker-section" id="tracker">
+        <div class="section-kicker"><span>02 / CLAIMS &amp; RECORD</span><span id="resultCount">— RECORDS</span></div>
+        <div class="section-heading"><div><h2>Follow the argument.</h2><p>Filter the record, open source links, and compare competing positions.</p></div><button id="addEntryBtn" class="primary-button" type="button"><span>＋</span> Add a source</button></div>
+
+        <div class="controls">
+          <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search claims, sources, evidence…" aria-label="Search entries"></label>
+          <label>STAKEHOLDER<select id="stakeholderFilter"><option value="">All stakeholders</option></select></label>
+          <label>POLICY AREA<select id="areaFilter"><option value="">All policy areas</option></select></label>
+          <label>FROM<input id="fromDate" type="date" value="2025-01-01"></label>
+          <label>TO<input id="toDate" type="date" value="2026-12-31"></label>
+          <label>RECORD TYPE<select id="typeFilter"><option value="">All types</option><option>Evidence</option><option>Commentary</option><option>Speculation</option></select></label>
+          <button class="reset-button" id="resetFilters" type="button">Reset</button>
+        </div>
+        <div class="table-head"><span>PUBLICATION / SOURCE</span><span>POSITION / CLAIM</span><span>IMPACT LENS</span><span>TYPE</span><span>COMPARE</span></div>
+        <div id="entryList" class="entry-list" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden>No entries match those filters. Try widening the date range or clearing a filter.</div>
+      </section>
+
+      <section class="compare-section" id="compareSection">
+        <div class="section-kicker"><span>03 / ARGUMENTS SIDE BY SIDE</span><span id="compareCount">0 SELECTED</span></div>
+        <div class="section-heading"><div><h2>Compare the case.</h2><p>Select up to three records above to place their claims, evidence and impacts side by side.</p></div><button id="clearCompare" class="reset-button" type="button">Clear comparison</button></div>
+        <div id="compareGrid" class="compare-grid"><div class="compare-placeholder">Choose records from the tracker above.</div></div>
+      </section>
+
+      <section class="method-section">
+        <div class="section-kicker"><span>04 / HOW TO READ THIS TRACKER</span><span>AUSTRALIA · FEDERAL POLICY</span></div>
+        <div class="method-grid">
+          <article><span class="type-badge evidence">EVIDENCE</span><h3>What can be checked</h3><p>Legislation, official costings, administrative data, research and documented findings. Evidence may still have limits, assumptions or uncertainty.</p></article>
+          <article><span class="type-badge commentary">COMMENTARY</span><h3>Who argues what</h3><p>A position, interpretation or prediction made by an identifiable organisation or person. Its source and interests are shown alongside it.</p></article>
+          <article><span class="type-badge speculation">SPECULATION</span><h3>What may happen</h3><p>A plausible future outcome that is not yet established. It stays labelled as a scenario until observed evidence can test it.</p></article>
+        </div>
+        <div class="caveat"><b>Scope note</b><span>This tracker is an analytical working record, not legal, tax or investment advice. Housing and business effects depend on policy design, supply conditions, behaviour and time. New entries should preserve the original source date and distinguish forecasts from observed outcomes.</span></div>
+      </section>
+    </main>
+    <footer><span>POLICY OBSERVER <i>/ AUSTRALIA</i></span><span>Source links open in a new tab · User additions are saved in this browser</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+
+  <dialog id="entryDialog" class="modal">
+    <form id="entryForm" method="dialog">
+      <div class="modal-header"><div><p class="eyebrow">CONTRIBUTE TO THE RECORD</p><h2>Add a source</h2></div><button class="icon-button" type="button" data-close="entryDialog" aria-label="Close">×</button></div>
+      <p class="modal-note">Enter the source's publication date and link. Separate the author's claim from what the evidence establishes.</p>
+      <div class="form-grid">
+        <label>Source / publication title<input required name="title" maxlength="140" placeholder="Report, speech, article, bill…"></label>
+        <label>Source URL<input required type="url" name="url" placeholder="https://…"></label>
+        <label>Publication date<input required type="date" name="date"></label>
+        <label>Stakeholder<select required name="stakeholder"><option value="">Choose one</option><option>Australian Government / Treasury</option><option>Parliament / PBO</option><option>Gary Stevenson</option><option>Economists / researchers</option><option>Business groups</option><option>Resource / mining sector</option><option>Small business</option><option>Unions</option><option>Housing organisations</option><option>Community / anti-poverty groups</option><option>Think tanks</option><option>Other</option></select></label>
+        <label>Policy area<select required name="area"><option value="">Choose one</option><option>Annual wealth tax</option><option>Capital gains tax</option><option>Negative gearing &amp; housing</option><option>Inheritance / estate tax</option><option>Trusts &amp; business structures</option><option>Resource rents</option><option>Wealth inequality</option><option>Tax distribution</option><option>Other</option></select></label>
+        <label>Record type<select required name="type"><option>Evidence</option><option>Commentary</option><option>Speculation</option></select></label>
+        <label class="wide">Claim or position<textarea required name="claim" rows="2" maxlength="500" placeholder="What is the source arguing or establishing?"></textarea></label>
+        <label class="wide">Evidence and limits<textarea name="evidence" rows="3" maxlength="700" placeholder="What supports the claim? What is uncertain or not established?"></textarea></label>
+        <label class="wide">Counterargument<textarea name="counter" rows="2" maxlength="500" placeholder="A credible opposing view, or what evidence would test this claim"></textarea></label>
+        <label>Likely housing impact<textarea name="housing" rows="2" maxlength="350"></textarea></label>
+        <label>Likely small-business impact<textarea name="business" rows="2" maxlength="350"></textarea></label>
+      </div>
+      <div class="modal-actions"><button class="reset-button" type="button" data-close="entryDialog">Cancel</button><button class="primary-button" type="submit">Save entry</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="assessmentDialog" class="modal">
+    <form id="assessmentForm" method="dialog">
+      <div class="modal-header"><div><p class="eyebrow">MAINTAIN THE SNAPSHOT</p><h2>Update current assessment</h2></div><button class="icon-button" type="button" data-close="assessmentDialog" aria-label="Close">×</button></div>
+      <p class="modal-note">This summary is editable and stored in this browser. Keep evidence, interpretation and open questions explicit.</p>
+      <label>Assessment<textarea name="assessment" rows="9" required></textarea></label>
+      <label>Last reviewed<input name="reviewed" type="date" required></label>
+      <div class="modal-actions"><button class="reset-button" type="button" data-close="assessmentDialog">Cancel</button><button class="primary-button" type="submit">Save assessment</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="detailDialog" class="modal detail-modal"><div id="detailContent"></div><div class="modal-actions"><button class="primary-button" type="button" data-close="detailDialog">Close</button></div></dialog>
+  <script src="./app.js" defer></script>
+</body>
+</html>
