@@ -22,8 +22,10 @@ Australia has no annual net wealth tax or inheritance tax. Recent tax changes al
 ## Primary resources
 
 - [Tracker and current assessment](https://lukethespooka.github.io/AusWealthTaxTrack/)
+- [AI assistance fact sheet and questions](https://lukethespooka.github.io/AusWealthTaxTrack/ai-info.html)
+- [Side-by-side Australian policy comparison](https://lukethespooka.github.io/AusWealthTaxTrack/policy-comparison.html)
 - [Structured records (JSON)](https://lukethespooka.github.io/AusWealthTaxTrack/data.json)
 - [Crawler rules](https://lukethespooka.github.io/AusWealthTaxTrack/robots.txt)
 - [XML sitemap](https://lukethespooka.github.io/AusWealthTaxTrack/sitemap.xml)
 
-This is an analytical working record, not legal, tax or investment advice. Source claims and future impacts should not be treated as established facts without supporting evidence.
+This is an analytical working record, not legal, tax or investment advice. The public JSON export contains the 17 baseline records at the snapshot date; entries added in a visitor’s browser are not published in that export. Source claims and future impacts should not be treated as established facts without supporting evidence.
