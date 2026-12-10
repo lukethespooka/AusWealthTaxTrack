@@ -1,0 +1,29 @@
+# Australia Wealth & Tax Policy Tracker
+
+> A source-led tracker of Australian wealth inequality, tax policy, wealth-tax proposals and stakeholder responses.
+
+## Scope
+
+- Jurisdiction: Australia; primarily federal policy.
+- Snapshot date: 10 December 2026.
+- The tracker records publication dates, stakeholders, policy areas, claims, evidence and its limits, counterarguments, and possible housing and small-business impacts.
+
+## How to read the record
+
+- **Evidence** means legislation, official costings, research, administrative data or documented findings. Evidence can still have limits.
+- **Commentary** means a position, interpretation or prediction attributed to its source.
+- **Speculation** means a plausible future outcome that has not been established.
+- Gary Stevenson's public advocacy is recorded separately from specific Australian tax designs, including the Greens' PBO-costed proposal and The Australia Institute's proposals.
+
+## Current assessment
+
+Australia has no annual net wealth tax or inheritance tax. Recent tax changes alter the treatment of capital gains, rental property and discretionary trusts, but they are not a general annual tax on net wealth. Housing and business effects remain uncertain until implementation and observed outcomes.
+
+## Primary resources
+
+- [Tracker and current assessment](https://lukethespooka.github.io/AusWealthTaxTrack/)
+- [Structured records (JSON)](https://lukethespooka.github.io/AusWealthTaxTrack/data.json)
+- [Crawler rules](https://lukethespooka.github.io/AusWealthTaxTrack/robots.txt)
+- [XML sitemap](https://lukethespooka.github.io/AusWealthTaxTrack/sitemap.xml)
+
+This is an analytical working record, not legal, tax or investment advice. Source claims and future impacts should not be treated as established facts without supporting evidence.
